@@ -1,6 +1,6 @@
 # Der Ruf des verschneiten Hispar
 
-<img align="right" height="200" src="https://github.com/kogo59/Eisumguertete_Hoehen_des_Mustagh/blob/main/images/cover.jpg">
+<img align="right" height="200" src="https://github.com/kogo59/Der_Ruf_des_verschneiten_Hispar/blob/main/images/cover.jpg">
 
 This is a git repository of the source files for the translation to german of the book "THE CALL OF THE SNOWY HISPAR"
 
