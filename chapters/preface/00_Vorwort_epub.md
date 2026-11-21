@@ -1,0 +1,131 @@
+# Verzeichnis der Abbildungen
+
+## Abbildungen des Haupttextes
+
+- [Telephotographie des Biafo-Hispar-Watershed-Peak vom Hispar-Gletscher aus.](ch001.xhtml#b000) — Frontispiz
+- [Bildnis der Verfasser](ch003.xhtml#b004) — gegenüber Seite 4
+- [Gilgit-Straße an der Nordostseite des Burzil-Flusses.](ch003.xhtml#b006) — gegenüber Seite 6
+- [Blick auf den Nanga Parbat vom Industal aus.](ch003.xhtml#b010) — gegenüber Seite 10
+- [Oase von Bunji, von der Schlucht im Süden aus gesehen](ch003.xhtml#b014)  — gegenüber Seite 14
+- **Nordwestwand des Rakaposhi vom Tal oberhalb Chalt aus** — gegenüber Seite 22
+- **Nordostwand des Rakaposhi von der Öffnung des Hasanabad-Nala in das Hunzatal aus** — gegenüber Seite 24
+- **Telephotographie des Gipfels des Rakaposhi vom Tal oberhalb Chalt aus** — gegenüber Seite 26
+- **Teil des Dorfes Niet bei Nagar** — gegenüber Seite 28
+- **Mir von Nagar zu Pferde im Lager der Verfasser** — gegenüber Seite 30
+- **Gruppe im Lager der Verfasser bei Nagar** — gegenüber Seite 32
+- **Männer von Nagar, im Grase hinter dem Lager der Verfasser sitzend** — gegenüber Seite 34
+- **Typen aus Nagar. Lambardar von Pisan** — gegenüber Seite 36
+- **Schwemmkegel, vom Nagar-Fluß durchschnitten** — gegenüber Seite 38
+- **Überquerung des Hispar-Flusses auf einer schmalen Brücke mit tragbarem Seilgeländer** — gegenüber Seite 40
+- **Dorf Hispar von Osten aus** — gegenüber Seite 44
+- **Inschrift der Expedition auf einer Felswand an der ersten Theodolitenstation** — gegenüber Seite 46
+- **Einige der Bergwände, die den Garumbar-Gletscher umschließen** — gegenüber Seite 50
+- **Vereinigung des Lak-Gletschers mit dem Hispar** — gegenüber Seite 52
+- **Telephotographie eines Berggipfels an der Ostseite der Vereinigung von Lak und Hispar** — gegenüber Seite 54
+- **Nushik La vom Grat oberhalb des Haigatum-Lagers aus** — gegenüber Seite 60
+- **Am Rande des Bergschrundes unter der senkrechten Wand des Mamelon** — gegenüber Seite 66
+- **Aufstieg über die Eiswand des Mamelon** — gegenüber Seite 68
+- **Auf dem Gipfel des Mamelon. Büßerschnee (*nieve penitente*)** — gegenüber Seite 70
+- **Blick auf die obere Fläche des Mamelon und die dahinterliegenden Berge von Südosten** — gegenüber Seite 72
+- **Triple Cornice Peak** — gegenüber Seite 74
+- **Unter der Wächte am Gipfel des Triple Cornice Peak stehend** — gegenüber Seite 76
+- **Blick nach Norden vom Triple Cornice Peak** — gegenüber Seite 78
+- **Blick nach Nordosten vom Triple Cornice Peak** — gegenüber Seite 80
+- **Telephotographie einer Felsnadel über der Öffnung des Sekambaris-Nala** — gegenüber Seite 82
+- **Erdpyramiden am Nordufer des Hispar westlich der Einmündung des Jutmaru** — gegenüber Seite 84
+- **Querung der Seitenmoräne an der Jutmaru-Mündung** — gegenüber Seite 88
+- **Lager an der Vereinigung der beiden Quellarme des Jutmaru-Gletschers** — gegenüber Seite 90
+- **Südostwand des östlichen Quellarmes des Jutmaru-Gletschers** — gegenüber Seite 90
+- **Furche zwischen dem Jutmaru-Gletscher und der Bergwand** — gegenüber Seite 92
+- **Lawine, die auf die Wand des östlichen Quellarmes des Jutmaru-Gletschers niedergeht** — gegenüber Seite 94
+- **Séracs am Ostrand des Jutmaru-Gletschers** — gegenüber Seite 94
+- **Wiedereinspringender Winkel an der Vereinigung des Jutmaru mit dem Hispar** — gegenüber Seite 96
+- **Errichtung eines Steinmannes am Nordufer des Hispar** — gegenüber Seite 98
+- **Alchori Col** — gegenüber Seite 102
+- **Unteres Basislager am Nordufer des Hispar** — gegenüber Seite 104
+- **Panorama der südlichen Eiswand des Hispar** — gegenüber Seite 106
+- **Frau Bullock Workman mit Zelt im Kanibasar-Lager** — gegenüber Seite 112
+- **Stelle des Kanibasar-Lagers beim zweiten Aufstieg des Gletschers** — gegenüber Seite 116
+- **Massiv am oberen Ende des östlichen Armes des Kanibasar** — gegenüber Seite 118
+- **Kanibasar-Gletscher, von seiner Vereinigung mit dem Hispar aus gesehen** — gegenüber Seite 120
+- **Oberes Basislager** — gegenüber Seite 124
+- **Panorama der Südseite des Biafo-Hispar-Wasserscheidegipfels und seiner Gegenpfeiler, vom Hispar-Paß aus** — gegenüber Seite 126
+- **Süd- und Westwand des Biafo-Hispar-Wasserscheidegipfels** — gegenüber Seite 128
+- **Süd- und Ostwand des Biafo-Hispar-Wasserscheidegipfels mit der Route** — gegenüber Seite 130
+- **Karawane beim Aufstieg über die Flanke des Biafo-Hispar-Wasserscheidegipfels** — gegenüber Seite 132
+- **Lager in 19.100 Fuß Höhe an der Flanke des Biafo-Hispar-Wasserscheidegipfels** — gegenüber Seite 134
+- **Eiswand des Südostgrates des Biafo-Hispar-Wasserscheidegipfels** — gegenüber Seite 136
+- **Abschnitt des Südostgrates des Biafo-Hispar-Wasserscheidegipfels mit aufsteigender Gesellschaft** — gegenüber Seite 138
+- **Frau Bullock Workman und zwei Gefährten auf dem Gipfel des Biafo-Hispar-Wasserscheidegipfels. Telephotographie** — gegenüber Seite 142
+- **Gipfel des Biafo-Hispar-Wasserscheidegipfels vom Biafo-Gletscher aus. Telephotographie** — gegenüber Seite 146
+- **Panorama der Gegend an der Vereinigung von Biafo- und Hispar-Gletscher** — gegenüber Seite 148
+- **Telephotographie eines Gipfels gegenüber dem Hispar-Paß** — gegenüber Seite 154
+- **Telephotographie der südlichen Hispar-Wand und des Pyramid Peak vom oberen Basislager aus** — gegenüber Seite 156
+- **Kulis beim Glissadieren über einen steilen Schneehang am Névé-Gletscher** — gegenüber Seite 162
+- **Schneelager auf dem Névé-Gletscher** — gegenüber Seite 164
+- **Aufstieg durch den Eisbruch am oberen Ende des Last-Moraine-Gletschers** — gegenüber Seite 168
+- **Steinmann auf der Schulter oberhalb des oberen Basislagers** — gegenüber Seite 170
+- **Karawane beim Annähern an den Hispar-Paß** — gegenüber Seite 172
+- **Blick vom Hispar-Paß den Hispar-Gletscher hinab** — gegenüber Seite 174
+- **Abstieg vom Hispar-Paß auf der Biafo-Seite** — gegenüber Seite 178
+- **Panorama der Gegend um die obere Hälfte des Biafo-Gletschers** — gegenüber Seite 182
+- **Oberer Teil der Biafo-Westwand am Vorgebirge** — gegenüber Seite 184
+- **Gipfel, welche das „Biafo-Walhalla“ bilden** — gegenüber Seite 186
+- **Vereinigung des großen westlichen Armes mit dem Biafo-Gletscher** — gegenüber Seite 190
+- **Lager auf dem Grunde des Border Lake, Biafo** — gegenüber Seite 192
+- **Überquerung einer Eisbrücke auf dem Biafo-Gletscher** — gegenüber Seite 196
+- **Ledge Camp am Biafo-Gletscher** — gegenüber Seite 198
+- **Lambardar und Kulis aus Nagar im Ledge Camp** — gegenüber Seite 200
+- **Transport eines Trägers mit verbundenen Augen über die Jhula, die den Braldoh-Fluß überspannt** — gegenüber Seite 202
+- **Aufstieg über einen Felsabsturz auf Leitern** — gegenüber Seite 204
+- **Schwemmkegel gegenüber dem Ende der Hispar-Zunge** — gegenüber Seite 210
+- **Ende der Zunge des Hispar-Gletschers** — gegenüber Seite 212
+- **Die unteren zwölf Meilen der südlichen Eisbarriere des Hispar** — gegenüber Seite 214
+- **Die oberen zehn Meilen der südlichen Eisbarriere des Hispar** — gegenüber Seite 216
+- **Telephotographie eines Abschnittes der Wand der südlichen Eisbarriere des Hispar** — gegenüber Seite 218
+- **Mit Schutt bedeckte Eishügel im Mittellauf des Hispar-Gletschers** — gegenüber Seite 220
+- **See im Mittellauf des Hispar-Gletschers** — gegenüber Seite 222
+- **Ein weiterer See nahe dem vorigen** — gegenüber Seite 222
+- **Seen auf dem Hispar in über 16.000 Fuß Höhe** — gegenüber Seite 224
+- **Border Lake am Jutmaru-Gletscher** — gegenüber Seite 224
+- **Oberfläche des Jutmaru-Gletschers eine Meile oberhalb seiner Vereinigung mit dem Hispar** — gegenüber Seite 228
+- **Fünf Moränen an der Seite des Haigatum-Gletschers** — gegenüber Seite 232
+- **Schuttrutschungen an der Seite des Jutmaru-Gletschers** — gegenüber Seite 234
+- **Intraglaziale Moränen am Rande des Haigatum-Gletschers** — gegenüber Seite 234
+- **Große Eismasse mit verwundenen Schichten, Jutmaru-Gletscher** — gegenüber Seite 236
+
+## Abbildungen zu Anhang I
+
+- **Gletscher auf der Route nach Hispar, auf Sir Martin Conways Karte nicht verzeichnet** — Seite 248
+- **Ende der Hispar-Zunge, gesehen von dem mit „23 VI. 08“ bezeichneten Felsen** — Seite 252
+- **Panorama des Jutmaru-Gletschers** — Seite 258
+- **Moränensenke bei Bittermal** — Seite 261
+- **Panorama des oberen Teiles des Kanibasar-Gletschers** — Seite 262
+- **Gletschersee nahe dem Hispar-Paß** — Seite 265
+- **Stumpf einer alten Thuja auf einer Moräne** — Seite 267
+- **Oberes Ende des Lak-Gletschers** — Seite 269
+- **Oberes Ende des Lak-Gletschers mit Eisbändern** — Seite 270
+- **Oberes Ende des Lak-Gletschers, weiter östlich** — Seite 271
+- **Moränensee und zweiter rechter Nebenarm des Lak-Gletschers** — Seite 272
+- **Querschnitt des Lak-Gletschers, den Schutt zeigend** — Seite 272
+- **Moränentrog nahe der Vereinigung des Lak mit dem Hispar-Gletscher** — Seite 273
+- **Pumarikish-Gletscher und rechte Seitenmoräne** — Seite 274
+- **Oberes Ende des Pumarikish-Gletschers** — Seite 275
+- **Querspalten auf dem Pumarikish-Gletscher** — Seite 276
+- **Khatumburumbun-Gletscher von der Hispar-Moräne aus** — Seite 277
+- **Sekambaris-Gletscher** — Seite 278
+- **Teil der Wasserscheide zwischen Kanibasar und dem westlich gelegenen Gletscher** — Seite 279
+- **Haigatum-Gletscher von der rechten Moräne nahe Hispar aus** — Seite 280
+- **Makorum-Gletscher** — Seite 281
+- **Garumbar-Gletscher vom Nordufer des Hispar aus** — Seite 282
+
+---
+
+*Alle Abbildungen des Buches, mit Ausnahme des Porträts, sind nach Photographien der Verfasser wiedergegeben. Die Abbildungen zu Anhang I wurden nach Photographien der Herren Dr. Calciati und Dr. Koncza reproduziert.*
+
+
+
+
+
+
+
