@@ -6,15 +6,15 @@
 - [Bildnis der Verfasser](ch003.xhtml#b004) — gegenüber Seite 4
 - [Gilgit-Straße an der Nordostseite des Burzil-Flusses.](ch003.xhtml#b006) — gegenüber Seite 6
 - [Blick auf den Nanga Parbat vom Industal aus.](ch003.xhtml#b010) — gegenüber Seite 10
-- [Oase von Bunji, von der Schlucht im Süden aus gesehen](ch003.xhtml#b014)  — gegenüber Seite 14
-- **Nordwestwand des Rakaposhi vom Tal oberhalb Chalt aus** — gegenüber Seite 22
-- **Nordostwand des Rakaposhi von der Öffnung des Hasanabad-Nala in das Hunzatal aus** — gegenüber Seite 24
-- **Telephotographie des Gipfels des Rakaposhi vom Tal oberhalb Chalt aus** — gegenüber Seite 26
-- **Teil des Dorfes Niet bei Nagar** — gegenüber Seite 28
-- **Mir von Nagar zu Pferde im Lager der Verfasser** — gegenüber Seite 30
-- **Gruppe im Lager der Verfasser bei Nagar** — gegenüber Seite 32
-- **Männer von Nagar, im Grase hinter dem Lager der Verfasser sitzend** — gegenüber Seite 34
-- **Typen aus Nagar. Lambardar von Pisan** — gegenüber Seite 36
+- [Oase von Bunji, von der Schlucht im Süden aus gesehen.](ch003.xhtml#b014)  — gegenüber Seite 14
+- [Nordwestwand des Rakaposhi vom Tal oberhalb Chalt aus.](ch004.xhtml#b022) — gegenüber Seite 22
+- [Nordostwand des Rakaposhi von der Öffnung des Hasanabad-Nala in das Hunzatal aus.](ch004.xhtml#b024) — gegenüber Seite 24
+- [Telephotographie des Gipfels des Rakaposhi vom Tal oberhalb Chalt aus.](ch004.xhtml#b026) — gegenüber Seite 26
+- [Teil des Dorfes Niet bei Nagar.](ch004.xhtml#b028) — gegenüber Seite 28
+- [Mir von Nagar zu Pferde im Lager der Verfasser.](ch004.xhtml#b030) — gegenüber Seite 30
+- [Gruppe im Lager der Verfasser bei Nagar.](ch004.xhtml#b032) — gegenüber Seite 32
+- [Männer von Nagar, im Grase hinter dem Lager der Verfasser sitzend.](ch004.xhtml#b034) — gegenüber Seite 34
+- [Typen aus Nagar. Lambardar von Pisan.](ch004.xhtml#b036)  — gegenüber Seite 36
 - **Schwemmkegel, vom Nagar-Fluß durchschnitten** — gegenüber Seite 38
 - **Überquerung des Hispar-Flusses auf einer schmalen Brücke mit tragbarem Seilgeländer** — gegenüber Seite 40
 - **Dorf Hispar von Osten aus** — gegenüber Seite 44
