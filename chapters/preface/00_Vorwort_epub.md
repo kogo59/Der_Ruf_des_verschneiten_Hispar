@@ -15,13 +15,13 @@
 - [Gruppe im Lager der Verfasser bei Nagar.](ch004.xhtml#b032) — gegenüber Seite 32
 - [Männer von Nagar, im Grase hinter dem Lager der Verfasser sitzend.](ch004.xhtml#b034) — gegenüber Seite 34
 - [Typen aus Nagar. Lambardar von Pisan.](ch004.xhtml#b036)  — gegenüber Seite 36
-- **Schwemmkegel, vom Nagar-Fluß durchschnitten** — gegenüber Seite 38
-- **Überquerung des Hispar-Flusses auf einer schmalen Brücke mit tragbarem Seilgeländer** — gegenüber Seite 40
-- **Dorf Hispar von Osten aus** — gegenüber Seite 44
-- **Inschrift der Expedition auf einer Felswand an der ersten Theodolitenstation** — gegenüber Seite 46
-- **Einige der Bergwände, die den Garumbar-Gletscher umschließen** — gegenüber Seite 50
-- **Vereinigung des Lak-Gletschers mit dem Hispar** — gegenüber Seite 52
-- **Telephotographie eines Berggipfels an der Ostseite der Vereinigung von Lak und Hispar** — gegenüber Seite 54
+- [Schwemmkegel, vom Nagar-Fluß durchschnitten.](ch005.xhtml#b038) — gegenüber Seite 38
+- [Überquerung des Hispar-Flusses auf einer schmalen Brücke mit tragbarem Seilgeländer.](ch005.xhtml#b040) — gegenüber Seite 40
+- [Dorf Hispar von Osten aus.](ch005.xhtml#b044) — gegenüber Seite 44
+- [Inschrift der Expedition auf einer Felswand an der ersten Theodolitenstation.](ch005.xhtml#b046) — gegenüber Seite 46
+- [Einige der Bergwände, die den Garumbar-Gletscher umschließen.](ch005.xhtml#b050) — gegenüber Seite 50
+- [Vereinigung des Lak-Gletschers mit dem Hispar.](ch005.xhtml#b052)  — gegenüber Seite 52
+- [Telephotographie eines Berggipfels an der Ostseite der Vereinigung von Lak und Hispar.](ch005.xhtml#b054) — gegenüber Seite 54
 - **Nushik La vom Grat oberhalb des Haigatum-Lagers aus** — gegenüber Seite 60
 - **Am Rande des Bergschrundes unter der senkrechten Wand des Mamelon** — gegenüber Seite 66
 - **Aufstieg über die Eiswand des Mamelon** — gegenüber Seite 68
