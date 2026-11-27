@@ -22,16 +22,16 @@
 - [Einige der Bergwände, die den Garumbar-Gletscher umschließen.](ch005.xhtml#b050) — gegenüber Seite 50
 - [Vereinigung des Lak-Gletschers mit dem Hispar.](ch005.xhtml#b052)  — gegenüber Seite 52
 - [Telephotographie eines Berggipfels an der Ostseite der Vereinigung von Lak und Hispar.](ch005.xhtml#b054) — gegenüber Seite 54
-- **Nushik La vom Grat oberhalb des Haigatum-Lagers aus** — gegenüber Seite 60
-- **Am Rande des Bergschrundes unter der senkrechten Wand des Mamelon** — gegenüber Seite 66
-- **Aufstieg über die Eiswand des Mamelon** — gegenüber Seite 68
-- **Auf dem Gipfel des Mamelon. Büßerschnee (*nieve penitente*)** — gegenüber Seite 70
-- **Blick auf die obere Fläche des Mamelon und die dahinterliegenden Berge von Südosten** — gegenüber Seite 72
-- **Triple Cornice Peak** — gegenüber Seite 74
-- **Unter der Wächte am Gipfel des Triple Cornice Peak stehend** — gegenüber Seite 76
-- **Blick nach Norden vom Triple Cornice Peak** — gegenüber Seite 78
-- **Blick nach Nordosten vom Triple Cornice Peak** — gegenüber Seite 80
-- **Telephotographie einer Felsnadel über der Öffnung des Sekambaris-Nala** — gegenüber Seite 82
+- [Nushik La vom Grat oberhalb des Haigatum-Lagers aus.](ch006.xhtml#b060) — gegenüber Seite 60
+- [Am Rande des Bergschrundes unter der senkrechten Wand des Mamelon.](ch006.xhtml#b066) — gegenüber Seite 66
+- [Aufstieg über die Eiswand des Mamelon.](ch006.xhtml#b068) — gegenüber Seite 68
+- [Auf dem Gipfel des Mamelon. Büßerschnee (*nieve penitente*).](ch006.xhtml#b070)  — gegenüber Seite 70
+- [Blick auf die obere Fläche des Mamelon und die dahinterliegenden Berge von Südosten.](ch006.xhtml#b072) — gegenüber Seite 72
+- [Triple Cornice Peak.](ch006.xhtml#b074) — gegenüber Seite 74
+- [Unter der Wächte am Gipfel des Triple Cornice Peak stehend.](ch006.xhtml#b076) — gegenüber Seite 76
+- [Blick nach Norden vom Triple Cornice Peak.](ch006.xhtml#b078) — gegenüber Seite 78
+- [Blick nach Nordosten vom Triple Cornice Peak.](ch006.xhtml#b080) — gegenüber Seite 80
+- [Telephotographie einer Felsnadel über der Öffnung des Sekambaris-Nala.](ch006.xhtml#b082) — gegenüber Seite 82
 - **Erdpyramiden am Nordufer des Hispar westlich der Einmündung des Jutmaru** — gegenüber Seite 84
 - **Querung der Seitenmoräne an der Jutmaru-Mündung** — gegenüber Seite 88
 - **Lager an der Vereinigung der beiden Quellarme des Jutmaru-Gletschers** — gegenüber Seite 90
