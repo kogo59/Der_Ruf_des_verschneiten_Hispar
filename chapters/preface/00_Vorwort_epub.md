@@ -32,15 +32,15 @@
 - [Blick nach Norden vom Triple Cornice Peak.](ch006.xhtml#b078) — gegenüber Seite 78
 - [Blick nach Nordosten vom Triple Cornice Peak.](ch006.xhtml#b080) — gegenüber Seite 80
 - [Telephotographie einer Felsnadel über der Öffnung des Sekambaris-Nala.](ch006.xhtml#b082) — gegenüber Seite 82
-- **Erdpyramiden am Nordufer des Hispar westlich der Einmündung des Jutmaru** — gegenüber Seite 84
-- **Querung der Seitenmoräne an der Jutmaru-Mündung** — gegenüber Seite 88
-- **Lager an der Vereinigung der beiden Quellarme des Jutmaru-Gletschers** — gegenüber Seite 90
-- **Südostwand des östlichen Quellarmes des Jutmaru-Gletschers** — gegenüber Seite 90
-- **Furche zwischen dem Jutmaru-Gletscher und der Bergwand** — gegenüber Seite 92
-- **Lawine, die auf die Wand des östlichen Quellarmes des Jutmaru-Gletschers niedergeht** — gegenüber Seite 94
-- **Séracs am Ostrand des Jutmaru-Gletschers** — gegenüber Seite 94
-- **Wiedereinspringender Winkel an der Vereinigung des Jutmaru mit dem Hispar** — gegenüber Seite 96
-- **Errichtung eines Steinmannes am Nordufer des Hispar** — gegenüber Seite 98
+- [Erdpyramiden am Nordufer des Hispar westlich der Einmündung des Jutmaru.](ch007.xhtml#b084)  — gegenüber Seite 84
+- [Querung der Seitenmoräne an der Jutmaru-Mündung.](ch007.xhtml#b088)   — gegenüber Seite 88
+- [Lager an der Vereinigung der beiden Quellarme des Jutmaru-Gletschers.](ch007.xhtml#b090) — gegenüber Seite 90
+- [Südostwand des östlichen Quellarmes des Jutmaru-Gletschers.](ch007.xhtml#b090a) — gegenüber Seite 90
+- [Furche zwischen dem Jutmaru-Gletscher und der Bergwand.](ch007.xhtml#b092) — gegenüber Seite 92
+- [Lawine, die auf die Wand des östlichen Quellarmes des Jutmaru-Gletschers niedergeht.](ch007.xhtml#b094) — gegenüber Seite 94
+- [Séracs am Ostrand des Jutmaru-Gletschers.](ch007.xhtml#b094a)  — gegenüber Seite 94
+- [Wiedereinspringender Winkel an der Vereinigung des Jutmaru mit dem Hispar.](ch007.xhtml#b096) — gegenüber Seite 96
+- [Errichtung eines Steinmannes am Nordufer des Hispar.](ch007.xhtml#b098) — gegenüber Seite 98
 - **Alchori Col** — gegenüber Seite 102
 - **Unteres Basislager am Nordufer des Hispar** — gegenüber Seite 104
 - **Panorama der südlichen Eiswand des Hispar** — gegenüber Seite 106
