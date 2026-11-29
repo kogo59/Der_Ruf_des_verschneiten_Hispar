@@ -41,14 +41,14 @@
 - [Séracs am Ostrand des Jutmaru-Gletschers.](ch007.xhtml#b094a)  — gegenüber Seite 94
 - [Wiedereinspringender Winkel an der Vereinigung des Jutmaru mit dem Hispar.](ch007.xhtml#b096) — gegenüber Seite 96
 - [Errichtung eines Steinmannes am Nordufer des Hispar.](ch007.xhtml#b098) — gegenüber Seite 98
-- **Alchori Col** — gegenüber Seite 102
-- **Unteres Basislager am Nordufer des Hispar** — gegenüber Seite 104
-- **Panorama der südlichen Eiswand des Hispar** — gegenüber Seite 106
-- **Frau Bullock Workman mit Zelt im Kanibasar-Lager** — gegenüber Seite 112
-- **Stelle des Kanibasar-Lagers beim zweiten Aufstieg des Gletschers** — gegenüber Seite 116
-- **Massiv am oberen Ende des östlichen Armes des Kanibasar** — gegenüber Seite 118
-- **Kanibasar-Gletscher, von seiner Vereinigung mit dem Hispar aus gesehen** — gegenüber Seite 120
-- **Oberes Basislager** — gegenüber Seite 124
+- [Alchori Col.](ch008.xhtml#b102) — gegenüber Seite 102
+- [Unteres Basislager am Nordufer des Hispar.](ch008.xhtml#b104) — gegenüber Seite 104
+- [Panorama der südlichen Eiswand des Hispar.](ch008.xhtml#b106) — gegenüber Seite 106
+- [Mrs. Bullock Workman mit Zelt im Kanibasar-Lager.](ch008.xhtml#b112)  — gegenüber Seite 112
+- [Stelle des Kanibasar-Lagers beim zweiten Aufstieg des Gletschers.](ch008.xhtml#b116)  — gegenüber Seite 116
+- [Massiv am oberen Ende des östlichen Armes des Kanibasar.](ch008.xhtml#b118) — gegenüber Seite 118
+- [Kanibasar-Gletscher, von seiner Vereinigung mit dem Hispar aus gesehen.](ch008.xhtml#b120)  — gegenüber Seite 120
+- [Oberes Basislager.](ch008.xhtml#b124)  — gegenüber Seite 124
 - **Panorama der Südseite des Biafo-Hispar-Wasserscheidegipfels und seiner Gegenpfeiler, vom Hispar-Paß aus** — gegenüber Seite 126
 - **Süd- und Westwand des Biafo-Hispar-Wasserscheidegipfels** — gegenüber Seite 128
 - **Süd- und Ostwand des Biafo-Hispar-Wasserscheidegipfels mit der Route** — gegenüber Seite 130
