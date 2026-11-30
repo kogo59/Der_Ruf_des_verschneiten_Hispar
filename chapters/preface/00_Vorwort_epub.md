@@ -49,16 +49,16 @@
 - [Massiv am oberen Ende des östlichen Armes des Kanibasar.](ch008.xhtml#b118) — gegenüber Seite 118
 - [Kanibasar-Gletscher, von seiner Vereinigung mit dem Hispar aus gesehen.](ch008.xhtml#b120)  — gegenüber Seite 120
 - [Oberes Basislager.](ch008.xhtml#b124)  — gegenüber Seite 124
-- **Panorama der Südseite des Biafo-Hispar-Wasserscheidegipfels und seiner Gegenpfeiler, vom Hispar-Paß aus** — gegenüber Seite 126
-- **Süd- und Westwand des Biafo-Hispar-Wasserscheidegipfels** — gegenüber Seite 128
-- **Süd- und Ostwand des Biafo-Hispar-Wasserscheidegipfels mit der Route** — gegenüber Seite 130
-- **Karawane beim Aufstieg über die Flanke des Biafo-Hispar-Wasserscheidegipfels** — gegenüber Seite 132
-- **Lager in 19.100 Fuß Höhe an der Flanke des Biafo-Hispar-Wasserscheidegipfels** — gegenüber Seite 134
-- **Eiswand des Südostgrates des Biafo-Hispar-Wasserscheidegipfels** — gegenüber Seite 136
-- **Abschnitt des Südostgrates des Biafo-Hispar-Wasserscheidegipfels mit aufsteigender Gesellschaft** — gegenüber Seite 138
-- **Frau Bullock Workman und zwei Gefährten auf dem Gipfel des Biafo-Hispar-Wasserscheidegipfels. Telephotographie** — gegenüber Seite 142
-- **Gipfel des Biafo-Hispar-Wasserscheidegipfels vom Biafo-Gletscher aus. Telephotographie** — gegenüber Seite 146
-- **Panorama der Gegend an der Vereinigung von Biafo- und Hispar-Gletscher** — gegenüber Seite 148
+- [Panorama der Südseite des Biafo-Hispar-Watershed Peaks und seiner Gegenpfeiler, vom Hispar-Paß aus.](ch009.xhtml#b126) — gegenüber Seite 126
+- [Süd- und Westwand des Biafo-Hispar-Watershed Peaks.](ch009.xhtml#b128) — gegenüber Seite 128
+- [Süd- und Ostwand des Biafo-Hispar-Watershed Peaks mit der Route.](ch009.xhtml#b130) — gegenüber Seite 130
+- [Karawane beim Aufstieg über die Flanke des Biafo-Hispar-Watershed Peaks.](ch009.xhtml#b132) — gegenüber Seite 132
+- [Lager in 19.100 Fuß Höhe an der Flanke des Biafo-Hispar-Watershed Peaks.](ch009.xhtml#b134) — gegenüber Seite 134
+- [Eiswand des Südostgrates des Biafo-Hispar-Watershed Peaks.](ch009.xhtml#b136) — gegenüber Seite 136
+- [Abschnitt des Südostgrates des Biafo-Hispar-Watershed Peaks mit aufsteigender Gesellschaft.](ch009.xhtml#b138) — gegenüber Seite 138
+- [Mrs. Bullock Workman und zwei Gefährten auf dem Gipfel des Biafo-Hispar-Watershed Peaks. Telephotographie.](ch009.xhtml#b142)  — gegenüber Seite 142
+- [Gipfel des Biafo-Hispar-Watershed Peaks vom Biafo-Gletscher aus. Telephotographie.](ch009.xhtml#b146) — gegenüber Seite 146
+- [Panorama der Gegend an der Vereinigung von Biafo- und Hispar-Gletscher.](ch009.xhtml#b148) — gegenüber Seite 148
 - **Telephotographie eines Gipfels gegenüber dem Hispar-Paß** — gegenüber Seite 154
 - **Telephotographie der südlichen Hispar-Wand und des Pyramid Peak vom oberen Basislager aus** — gegenüber Seite 156
 - **Kulis beim Glissadieren über einen steilen Schneehang am Névé-Gletscher** — gegenüber Seite 162
