@@ -59,20 +59,20 @@
 - [Mrs. Bullock Workman und zwei Gefährten auf dem Gipfel des Biafo-Hispar-Watershed Peaks. Telephotographie.](ch009.xhtml#b142)  — gegenüber Seite 142
 - [Gipfel des Biafo-Hispar-Watershed Peaks vom Biafo-Gletscher aus. Telephotographie.](ch009.xhtml#b146) — gegenüber Seite 146
 - [Panorama der Gegend an der Vereinigung von Biafo- und Hispar-Gletscher.](ch009.xhtml#b148) — gegenüber Seite 148
-- **Telephotographie eines Gipfels gegenüber dem Hispar-Paß** — gegenüber Seite 154
-- **Telephotographie der südlichen Hispar-Wand und des Pyramid Peak vom oberen Basislager aus** — gegenüber Seite 156
-- **Kulis beim Glissadieren über einen steilen Schneehang am Névé-Gletscher** — gegenüber Seite 162
-- **Schneelager auf dem Névé-Gletscher** — gegenüber Seite 164
-- **Aufstieg durch den Eisbruch am oberen Ende des Last-Moraine-Gletschers** — gegenüber Seite 168
-- **Steinmann auf der Schulter oberhalb des oberen Basislagers** — gegenüber Seite 170
-- **Karawane beim Annähern an den Hispar-Paß** — gegenüber Seite 172
-- **Blick vom Hispar-Paß den Hispar-Gletscher hinab** — gegenüber Seite 174
-- **Abstieg vom Hispar-Paß auf der Biafo-Seite** — gegenüber Seite 178
-- **Panorama der Gegend um die obere Hälfte des Biafo-Gletschers** — gegenüber Seite 182
-- **Oberer Teil der Biafo-Westwand am Vorgebirge** — gegenüber Seite 184
-- **Gipfel, welche das „Biafo-Walhalla“ bilden** — gegenüber Seite 186
-- **Vereinigung des großen westlichen Armes mit dem Biafo-Gletscher** — gegenüber Seite 190
-- **Lager auf dem Grunde des Border Lake, Biafo** — gegenüber Seite 192
+- [Telephotographie eines Gipfels gegenüber dem Hispar-Paß.](ch010.xhtml#b154)  — gegenüber Seite 154
+- [Telephotographie der südlichen Hispar-Wand und des Pyramid Peak vom oberen Basislager aus.](ch010.xhtml#b156) — gegenüber Seite 156
+- [Kulis beim Glissadieren über einen steilen Schneehang am Névé-Gletscher.](ch010.xhtml#b162)  — gegenüber Seite 162
+- [Schneelager auf dem Névé-Gletscher.](ch010.xhtml#b164) — gegenüber Seite 164
+- [Aufstieg durch den Eisbruch am oberen Ende des Last-Moraine-Gletschers.](ch010.xhtml#b168) — gegenüber Seite 168
+- [Steinmann auf der Schulter oberhalb des oberen Basislagers.](ch010.xhtml#b170)  — gegenüber Seite 170
+- [Karawane beim Annähern an den Hispar-Paß.](ch010.xhtml#b172) — gegenüber Seite 172
+- [Blick vom Hispar-Paß den Hispar-Gletscher hinab.](ch010.xhtml#b174) — gegenüber Seite 174
+- [Abstieg vom Hispar-Paß auf der Biafo-Seite.](ch011.xhtml#b178) — gegenüber Seite 178
+- [Panorama der Gegend um die obere Hälfte des Biafo-Gletschers.](ch011.xhtml#b182) — gegenüber Seite 182
+- [Oberer Teil der Biafo-Westwand am Vorgebirge.](ch011.xhtml#b184)  — gegenüber Seite 184
+- [Gipfel, welche das „Biafo-Walhalla“ bilden.](ch011.xhtml#b186) — gegenüber Seite 186
+- [Vereinigung des großen westlichen Armes mit dem Biafo-Gletscher.](ch011.xhtml#b190) — gegenüber Seite 190
+- [Lager auf dem Grunde des Border Lake, Biafo.](ch011.xhtml#b192) — gegenüber Seite 192
 - **Überquerung einer Eisbrücke auf dem Biafo-Gletscher** — gegenüber Seite 196
 - **Ledge Camp am Biafo-Gletscher** — gegenüber Seite 198
 - **Lambardar und Kulis aus Nagar im Ledge Camp** — gegenüber Seite 200
