@@ -73,12 +73,12 @@
 - [Gipfel, welche das „Biafo-Walhalla“ bilden.](ch011.xhtml#b186) — gegenüber Seite 186
 - [Vereinigung des großen westlichen Armes mit dem Biafo-Gletscher.](ch011.xhtml#b190) — gegenüber Seite 190
 - [Lager auf dem Grunde des Border Lake, Biafo.](ch011.xhtml#b192) — gegenüber Seite 192
-- **Überquerung einer Eisbrücke auf dem Biafo-Gletscher** — gegenüber Seite 196
-- **Ledge Camp am Biafo-Gletscher** — gegenüber Seite 198
-- **Lambardar und Kulis aus Nagar im Ledge Camp** — gegenüber Seite 200
-- **Transport eines Trägers mit verbundenen Augen über die Jhula, die den Braldoh-Fluß überspannt** — gegenüber Seite 202
-- **Aufstieg über einen Felsabsturz auf Leitern** — gegenüber Seite 204
-- **Schwemmkegel gegenüber dem Ende der Hispar-Zunge** — gegenüber Seite 210
+- [Überquerung einer Eisbrücke auf dem Biafo-Gletscher.](ch012.xhtml#b196) — gegenüber Seite 196
+- [Ledge Camp am Biafo-Gletscher.](ch012.xhtml#b198) — gegenüber Seite 198
+- [Lambardar und Kulis aus Nagar im Ledge Camp.](ch012.xhtml#b200) — gegenüber Seite 200
+- [Transport eines Trägers mit verbundenen Augen über die Jhula, die den Braldoh-Fluß überspannt.](ch012.xhtml#b202)  — gegenüber Seite 202
+- [Aufstieg über einen Felsabsturz auf Leitern.](ch012.xhtml#b204) — gegenüber Seite 204
+- [Schwemmkegel gegenüber dem Ende der Hispar-Zunge.](ch012.xhtml#b210) — gegenüber Seite 210
 - **Ende der Zunge des Hispar-Gletschers** — gegenüber Seite 212
 - **Die unteren zwölf Meilen der südlichen Eisbarriere des Hispar** — gegenüber Seite 214
 - **Die oberen zehn Meilen der südlichen Eisbarriere des Hispar** — gegenüber Seite 216
