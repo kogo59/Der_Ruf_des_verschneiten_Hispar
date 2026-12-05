@@ -5,7 +5,7 @@ Unterer Eisbruch des Biafo — Ledge Camp — Ankunft in Askole — Nagarer verb
 sich mit den Bewohnern von Askole — Nagarer Kulis ausbezahlt — Träger mit
 verbundenen Augen über die Seilbrücke getragen — Ein schwieriger und
 gefährlicher Bergweg — Überschreitung des Braldoh-Flusses bei Zak — Ungünstiges
-Wetter auf den Deosai-Ebenen — Gurais nach Srinagar .<br/><br /> 
+Wetter auf den Deosai-Ebenen — Gurais nach Srinagar.<br/><br /> 
 ::::
 
 ::: justified

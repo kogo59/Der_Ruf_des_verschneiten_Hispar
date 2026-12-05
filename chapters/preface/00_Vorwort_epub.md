@@ -79,20 +79,20 @@
 - [Transport eines Trägers mit verbundenen Augen über die Jhula, die den Braldoh-Fluß überspannt.](ch012.xhtml#b202)  — gegenüber Seite 202
 - [Aufstieg über einen Felsabsturz auf Leitern.](ch012.xhtml#b204) — gegenüber Seite 204
 - [Schwemmkegel gegenüber dem Ende der Hispar-Zunge.](ch012.xhtml#b210) — gegenüber Seite 210
-- **Ende der Zunge des Hispar-Gletschers** — gegenüber Seite 212
-- **Die unteren zwölf Meilen der südlichen Eisbarriere des Hispar** — gegenüber Seite 214
-- **Die oberen zehn Meilen der südlichen Eisbarriere des Hispar** — gegenüber Seite 216
-- **Telephotographie eines Abschnittes der Wand der südlichen Eisbarriere des Hispar** — gegenüber Seite 218
-- **Mit Schutt bedeckte Eishügel im Mittellauf des Hispar-Gletschers** — gegenüber Seite 220
-- **See im Mittellauf des Hispar-Gletschers** — gegenüber Seite 222
-- **Ein weiterer See nahe dem vorigen** — gegenüber Seite 222
-- **Seen auf dem Hispar in über 16.000 Fuß Höhe** — gegenüber Seite 224
-- **Border Lake am Jutmaru-Gletscher** — gegenüber Seite 224
-- **Oberfläche des Jutmaru-Gletschers eine Meile oberhalb seiner Vereinigung mit dem Hispar** — gegenüber Seite 228
-- **Fünf Moränen an der Seite des Haigatum-Gletschers** — gegenüber Seite 232
-- **Schuttrutschungen an der Seite des Jutmaru-Gletschers** — gegenüber Seite 234
-- **Intraglaziale Moränen am Rande des Haigatum-Gletschers** — gegenüber Seite 234
-- **Große Eismasse mit verwundenen Schichten, Jutmaru-Gletscher** — gegenüber Seite 236
+- [Ende der Zunge des Hispar-Gletschers.](ch013.xhtml#b212) — gegenüber Seite 212
+- [Die unteren zwölf Meilen der südlichen Eisbarriere des Hispar.](ch013.xhtml#b214) — gegenüber Seite 214
+- [Die oberen zehn Meilen der südlichen Eisbarriere des Hispar.](ch013.xhtml#b216)  — gegenüber Seite 216
+- [Telephotographie eines Abschnittes der Wand der südlichen Eisbarriere des Hispar.](ch013.xhtml#b218) — gegenüber Seite 218
+- [Mit Schutt bedeckte Eishügel im Mittellauf des Hispar-Gletschers.](ch013.xhtml#b220) — gegenüber Seite 220
+- [See im Mittellauf des Hispar-Gletschers.](ch013.xhtml#b222) — gegenüber Seite 222
+- [Ein weiterer See nahe dem vorigen.](ch013.xhtml#b222a) — gegenüber Seite 222
+- [Seen auf dem Hispar in über 16.000 Fuß Höhe.](ch013.xhtml#b224) — gegenüber Seite 224
+- [Randsee am Jutmaru-Gletscher.](ch013.xhtml#b224a) — gegenüber Seite 224
+- [Oberfläche des Jutmaru-Gletschers eine Meile oberhalb seiner Vereinigung mit dem Hispar.](ch013.xhtml#b228) — gegenüber Seite 228
+- [Fünf Moränen an der Seite des Haigatum-Gletschers.](ch013.xhtml#b232) — gegenüber Seite 232
+- [Schuttrutschungen an der Seite des Jutmaru-Gletschers.](ch013.xhtml#b234) — gegenüber Seite 234
+- [Intraglaziale Moränen am Rande des Haigatum-Gletschers.](ch013.xhtml#b234a) — gegenüber Seite 234
+- [Große Eismasse mit verwundenen Schichten, Jutmaru-Gletscher.](ch013.xhtml#b236) — gegenüber Seite 236
 
 ## Abbildungen zu Anhang I
 
