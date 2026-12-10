@@ -3,10 +3,11 @@
 :::: { .fs-xs .justified } 
 Behauptungen über die Höhe des Mount Huascaran — Mrs. Bullock Workman entsendet
 eine Expedition zur Triangulation seiner beiden Gipfel — Einzelheiten der
-Arbeiten — Ergebnisse.<br/><br /> 
+Arbeiten — Ergebnisse.
+<br/><br /> 
 ::::
 
-::: justified
+:::: justified
 
 Wenden wir uns nun für einen Augenblick von der Betrachtung des Karakorum einer
 Frage zu, die einen Berg auf der entgegengesetzten Seite der Erde betrifft — in
@@ -107,7 +108,7 @@ wird — der höchste Gipfel der Anden ist. Und sie zeigen ferner, daß die Höh
 niedrigeren Gipfels des Huascaran, den Miss Peck bestiegen zu haben behauptete,
 etwa 1.500 Fuß unter der größten von Mrs. Bullock Workman erreichten Höhe liegt.
 
-:::
+::::
 
 
 [^120]: [Raimondi erwähnt in seinem klassischen Werke über Peru aus dem Jahre 1876 den Ingenieur Kindl im Zusammenhang mit der Triangulation des Huascaran. Dessen Beobachtungen wurden offenbar im Zuge der Vermessungsarbeiten für die Eisenbahn im Huaráz-Tal vorgenommen. Die dem Gipfel seitdem zugeschriebene Höhe von 6.721 Metern (22.044 Fuß) scheint das Ergebnis von Kindls Messung gewesen zu sein.]{.footnote }

@@ -552,7 +552,7 @@ Schichtung wegen des verfärbten und schuttbedeckten Zustandes des Eises nicht z
 erkennen.
 
 :::: { .wrap-70 .caption .align-center  }
-![Eine große Eismasse am Rande des Jutmaru-Gletschers, teilweise in einen Randsee eingetaucht. Man beachte die verdrehten Schichten der Masse und die große Menge von Felsschutt auf ihrer Oberfläche und in ihrem Innern; beim Abschmelzen wurde dieser Schutt frei und fiel in kurzen Abständen in den See. Auf dem Wasser treiben Eisschollen.](Hispar_236.jpg "REine große Eismasse am Rande des Jutmaru-Gletschers, teilweise in einen Randsee eingetaucht. Man beachte die verdrehten Schichten der Masse und die große Menge von Felsschutt auf ihrer Oberfläche und in ihrem Innern; beim Abschmelzen wurde dieser Schutt frei und fiel in kurzen Abständen in den See. Auf dem Wasser treiben Eisschollen."){#b236}
+![Eine große Eismasse am Rande des Jutmaru-Gletschers, teilweise in einen Randsee eingetaucht. Man beachte die verdrehten Schichten der Masse und die große Menge von Felsschutt auf ihrer Oberfläche und in ihrem Innern; beim Abschmelzen wurde dieser Schutt frei und fiel in kurzen Abständen in den See. Auf dem Wasser treiben Eisschollen.](Hispar_236.jpg "Eine große Eismasse am Rande des Jutmaru-Gletschers, teilweise in einen Randsee eingetaucht. Man beachte die verdrehten Schichten der Masse und die große Menge von Felsschutt auf ihrer Oberfläche und in ihrem Innern; beim Abschmelzen wurde dieser Schutt frei und fiel in kurzen Abständen in den See. Auf dem Wasser treiben Eisschollen."){#b236}
 ::::
 
 Keiner jener grasbewachsenen, mit Blumen übersäten Maidans, die im Zusammenhang
@@ -565,6 +565,7 @@ Lagerplatz benutzt. Er war alluvialen Ursprungs und hatte erst vor kurzer Zeit
 den Boden eines Randsees gebildet, der größtenteils durch Schlammablagerungen
 verlandet war, welche von Bächen eines darüberliegenden Gletschers in ihn
 hineingetragen worden waren.
+
 :::
 
 [^110]: [Vgl. *Peaks and Glaciers of Nun Kun*, S. 44, Abbildung.]{.footnote }
