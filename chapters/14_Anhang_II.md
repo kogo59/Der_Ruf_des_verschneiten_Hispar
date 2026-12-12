@@ -3,6 +3,7 @@
 ::: justified 
 
 KURZE UNTERSUCHUNG<sup>[^1400]</sup> DES LITHOLOGISCHEN MATERIALS (GESTEINE UND SANDE), MITGEBRACHT VON DR. C. CALCIATI AUS DEM BECKEN DES HISPAR-GLETSCHERS (HIMALAYA, N.W.)  
+:::
 
 :::: align-center
 *(Bullock-Workman-Expedition, 1908)*
@@ -10,14 +11,19 @@ KURZE UNTERSUCHUNG<sup>[^1400]</sup> DES LITHOLOGISCHEN MATERIALS (GESTEINE UND 
 
 ## Gesteine
 
+::: justified 
+
 *Biotitgranit* – das in der ganzen Gegend vorherrschende Gestein –, grobkörnig,
 zusammengesetzt aus Quarz, Feldspat und braunem Biotit mit metallischem Glanz.
 Der Feldspat ist vertreten durch Mikroklin, einen sauren Plagioklas und
 Orthoklas, an welchem die gitterartige Zwillingsstruktur (Michel-Lévy) deutlich
 hervortritt. Als Nebengemengteile finden sich Zirkon, Turmalin, Sphen und
 Apatit.
+:::
 
 ### Gesteine der Ostwand des Lak-Gletschers
+
+::: justified 
 
 *Granatführender Pegmatit*, mikromer, von weißer Farbe, aus Quarz und Mikroklin
 mit wenig Albit und reichlich rosafarbenem Granat zusammengesetzt.
@@ -27,19 +33,25 @@ Häufige Einschlüsse von Zirkon und Turmalin im Quarz und in den Feldspäten.
 *Quarzit*, körnig, mit harzigem Glanz und gelblich-rötlicher Färbung.
 
 *Granitischer Biotitgneis*, reich an Oligoklas.
+:::
 
 ### Gesteine des nordwestlichen Hanges des Lak-Gletschers
+
+::: justified 
 
 *Epidotit*, aphanitisch, gelblichgrün, aus Quarz, Epidot und körnigem Pyrit
 zusammengesetzt.
 
 *Biotit-Glimmerschiefer.*
+:::
 
 ### Gestein, das zum Teil den rechten (westlichen) Hang des Pumarikish-Gletschers bildet, eines südlichen Nebenarmes des Hispar
 
+::: justified 
+
 *Grobkörniger Dolomitkalkstein* von sehr geringer Festigkeit.
 
-Er enthält:
+| Er enthält:
 
 | CrCO₃ = 82,77  
 | MgCO₃ = 17,87  
@@ -49,8 +61,11 @@ Er enthält:
 
 Ein vom Lak-Gletscher stammendes Stück enthält weißen Glimmer; ein anderes
 grünlichen Talk.
+:::
 
 ## Sande
+
+::: justified 
 
 *Sand* – grobkörnig, mit nur geringster Spur fluviatiler Bearbeitung –, geführt
 von dem Wildbach, dessen Wasser einem kleinen Hängegletscher und dem
@@ -70,8 +85,8 @@ Der Zusammensetzung nach dem vorigen ähnlich, jedoch feinkörniger.
 Den vorigen ähnlich, jedoch reich an Gesteinsbruchstücken: Glimmerschiefer sowie
 Biotitgranit oder Zweiglimmergranit.
 
-**Oberflächliche Mittelmoräne des Makorum-Gletschers, eines südlichen Nebenarmes
-des Hispar.**
+*Oberflächliche Mittelmoräne des Makorum-Gletschers, eines südlichen Nebenarmes
+des Hispar.*
 
 Sie besteht zum größten Teil aus tonigem Material mit Pflanzenresten. Durch
 wiederholtes Auswaschen erhält man etwas Sand, der den vorigen ähnlich ist; doch
@@ -99,13 +114,13 @@ Als Schlußfolgerung darf angenommen werden, daß das Becken des Hispar-Gletsche
 aus gneis- und granitartigen Gesteinen aufgebaut ist, wahrscheinlich archäischen
 Alters, denen Kalkstein und schieferige Gesteine beigesellt sind, welche jüngere
 Formationen vertreten mögen.
+:::
 
 :::: align-right
 DR. ALESSANDRO ROCCATI<br/>
 <small>*Professor am Königlichen Polytechnikum zu Turin.*</small>
 ::::
 
-:::
 
 [^1400]: [Vgl. die vollständige Untersuchung: A. Roccati, *Sopra alcune rocce e sabbie del bacino del Ghiacciaio Hispar (Himalaya Nord-occidentale).* Padua, Società Co-op. Tipografica, 1909.]{.footnote }
 

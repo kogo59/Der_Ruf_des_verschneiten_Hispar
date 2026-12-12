@@ -184,7 +184,7 @@ Herrn Haydens Station Nr. 1 aufgesucht, ein gewaltiger Granitblock gegenüber de
 Ende der Zunge, auf dem seine mit schwarzer Farbe angebrachte Inschrift noch so
 frisch leuchtete, als wäre sie am Tage zuvor aufgetragen worden. Von dort aus
 war seine Station Nr. 2 auf der Felswand auf der gegenüberliegenden Seite des
-Nala leicht zu erkennen, und die Beschriftung darauf ließ sich mit dem Feldglas
+Nala<sup>[^100]</sup> leicht zu erkennen, und die Beschriftung darauf ließ sich mit dem Feldglas
 lesen. Auf der Oberseite des Felsblocks wurde für photographische Aufnahmen und
 Visierungen ein Stativ aufgestellt. Eine vom Gipfel desselben auf Station 2
 gerichtete Visierlinie führte unmittelbar über das äußerste Ende der

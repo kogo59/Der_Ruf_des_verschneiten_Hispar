@@ -96,28 +96,28 @@
 
 ## Abbildungen zu Anhang I
 
-- [Gletscher auf der Route nach Hispar, auf Sir Martin Conways Karte nicht verzeichnet.](ch014.xhtml#b248) — Seite 248
-- [Ende der Hispar-Zunge, gesehen von dem mit „23 VI. 08“ bezeichneten Felsen.](ch014.xhtml#b252)  — Seite 252
-- [anorama des Jutmaru-Gletschers.](ch014.xhtml#b258) — Seite 258
-- [Moränensenke bei Bittermal.](ch014.xhtml#b261) — Seite 261
-- [Panorama des oberen Teiles des Kanibasar-Gletschers.](ch014.xhtml#b262) — Seite 262
-- [Gletschersee nahe dem Hispar-Paß.](ch014.xhtml#b265) — Seite 265
-- [Stumpf einer alten Thuja auf einer Moräne.](ch014.xhtml#b267) — Seite 267
-- [Oberes Ende des Lak-Gletschers.](ch014.xhtml#b269) — Seite 269
-- [Oberes Ende des Lak-Gletschers mit Eisbändern.](ch014.xhtml#b270) — Seite 270
-- [Oberes Ende des Lak-Gletschers, weiter östlich.](ch014.xhtml#b271)  — Seite 271
-- [Moränensee und zweiter rechter Nebenarm des Lak-Gletschers.](ch014.xhtml#b272) — Seite 272
-- [Querschnitt des Lak-Gletschers, den Schutt zeigend](ch014.xhtml#b272a) — Seite 272
-- [Moränentrog nahe der Vereinigung des Lak mit dem Hispar-Gletscher.](ch014.xhtml#b273) — Seite 273
-- [Pumarikish-Gletscher und rechte Seitenmoräne.](ch014.xhtml#b274) — Seite 274
-- [Oberes Ende des Pumarikish-Gletschers.](ch014.xhtml#b275) — Seite 275
-- [Querspalten auf dem Pumarikish-Gletscher.](ch014.xhtml#b276) — Seite 276
-- [Khatumburumbun-Gletscher von der Hispar-Moräne aus.](ch014.xhtml#b277)  — Seite 277
-- [Sekambaris-Gletscher.](ch014.xhtml#b278) — Seite 278
-- [Teil der Wasserscheide zwischen Kanibasar und dem westlich gelegenen Gletscher.](ch014.xhtml#b279) — Seite 279
-- [Haigatum-Gletscher von der rechten Moräne nahe Hispar aus.](ch014.xhtml#b280) — Seite 280
-- [Makorum-Gletscher.](ch014.xhtml#b281)  — Seite 281
-- [Garumbar-Gletscher vom Nordufer des Hispar aus.](ch014.xhtml#b282) — Seite 282
+- [Gletscher auf der Route nach Hispar, auf Sir Martin Conways Karte nicht verzeichnet.](ch015.xhtml#b248) — Seite 248
+- [Ende der Hispar-Zunge, gesehen von dem mit „23 VI. 08“ bezeichneten Felsen.](ch015.xhtml#b252)  — Seite 252
+- [Panorama des Jutmaru-Gletschers.](ch015.xhtml#b258) — Seite 258
+- [Moränensenke bei Bittermal.](ch015.xhtml#b261) — Seite 261
+- [Panorama des oberen Teiles des Kanibasar-Gletschers.](ch015.xhtml#b262) — Seite 262
+- [Gletschersee nahe dem Hispar-Paß.](ch015.xhtml#b265) — Seite 265
+- [Stumpf einer alten Thuja auf einer Moräne.](ch015.xhtml#b267) — Seite 267
+- [Oberes Ende des Lak-Gletschers.](ch015.xhtml#b269) — Seite 269
+- [Oberes Ende des Lak-Gletschers mit Eisbändern.](ch015.xhtml#b270) — Seite 270
+- [Oberes Ende des Lak-Gletschers, weiter östlich.](ch015.xhtml#b271)  — Seite 271
+- [Moränensee und zweiter rechter Nebenarm des Lak-Gletschers.](ch015.xhtml#b272) — Seite 272
+- [Querschnitt des Lak-Gletschers, den Schutt zeigend](ch015.xhtml#b272a) — Seite 272
+- [Moränentrog nahe der Vereinigung des Lak mit dem Hispar-Gletscher.](ch015.xhtml#b273) — Seite 273
+- [Pumarikish-Gletscher und rechte Seitenmoräne.](ch015.xhtml#b274) — Seite 274
+- [Oberes Ende des Pumarikish-Gletschers.](ch015.xhtml#b275) — Seite 275
+- [Querspalten auf dem Pumarikish-Gletscher.](ch015.xhtml#b276) — Seite 276
+- [Khatumburumbun-Gletscher von der Hispar-Moräne aus.](ch015.xhtml#b277)  — Seite 277
+- [Sekambaris-Gletscher.](ch015.xhtml#b278) — Seite 278
+- [Teil der Wasserscheide zwischen Kanibasar und dem westlich gelegenen Gletscher.](ch015.xhtml#b279) — Seite 279
+- [Haigatum-Gletscher von der rechten Moräne nahe Hispar aus.](ch015.xhtml#b280) — Seite 280
+- [Makorum-Gletscher.](ch015.xhtml#b281)  — Seite 281
+- [Garumbar-Gletscher vom Nordufer des Hispar aus.](ch015.xhtml#b282) — Seite 282
 
 ---
 
